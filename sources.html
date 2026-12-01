@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>How it is sourced — Buried Risk Reports</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="mark" href="index.html">
+        <span class="mark-kicker">Draft</span>
+        <span class="mark-name">Buried Risk Reports</span>
+        <small>Munitions and buried-hazard site records</small>
+      </a>
+      <nav aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="data.html">Data</a>
+        <a href="sample.html">Sample</a>
+        <a href="sources.html" aria-current="page">Sources</a>
+        <a href="licensing.html">Licensing</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main id="content">
+    <div class="wrap">
+      <header class="page-head">
+        <p class="kicker">Draft for review. Not a published offer.</p>
+        <h1>How it is sourced</h1>
+        <p class="lede">Official and primary sources, the three verification labels, and the dates stored on each layer.</p>
+      </header>
+      
+    <h2>How a record is checked</h2>
+    <p>The public project's schema uses three labels. They are copied here without a looser reading:</p>
+    <ul>
+      <li><strong>Verified.</strong> The listed facts were confirmed from official or other allowed primary sources.</li>
+      <li><strong>Partly verified.</strong> Official identity (and usually an EPA listing, permit notice, or documented incident) is confirmed, but inventory, current operations, some dates, or some incident details remain incomplete, or a notice was read only as a reproduction of an official text.</li>
+      <li><strong>Unverified.</strong> A claim was recorded but not confirmed against a primary source.</li>
+    </ul>
+    <p>Blank fields mean no source was found. A blank is not a zero and not a no. The Canada file labels all 864 records partly verified: the official identity is confirmed, and the inventory does not publish a surveyed location.</p>
+    <p>Preferred sources in the project are EPA and state environmental records, GAO, the DoD Inspector General, DTIC, Army and other official releases, court filings, AP, Reuters, and local news. The project does not cite the New York Times, CNN, MSNBC/MS NOW, Fox News, Snopes, or PolitiFact. This draft does not cite them either.</p>
+
+    <h2>Coordinates</h2>
+    <p>For the U.S. open-burning facilities, latitude and longitude are EPA Facility Registry Service LATITUDE83 and LONGITUDE83 for the site's RCRA ID when FRS has them. Collection method and accuracy are kept when FRS provides them. Coordinates are not guessed and are not manually offset.</p>
+    <p>FUDS points and polygons come from the USACE FUDS Data map service. Polygons in the public project are simplified, about 0.0008 degree tolerance, rounded to four decimals, and are not survey-grade. FUSRAP points are shown only where a location was checked. Canada points are official geographic-name points, not site footprints, and only when one official name matches.</p>
+
+    <h2>Primary sources for this cut</h2>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Layer</th><th>Source</th></tr></thead>
+      <tbody>
+        <tr><td>FUDS</td><td><a href="https://geospatial.sec.usace.army.mil/server/rest/services/Military/FUDS_Data/MapServer">USACE FUDS Data map service</a>, FY24. Checked 2026-11-25.</td></tr>
+        <tr><td>Active FUSRAP</td><td><a href="https://www.usace.army.mil/Missions/Environmental/FUSRAP/">USACE FUSRAP</a>, the <a href="https://www.energy.gov/lm/articles/lm-fusrap-fact-sheet">DOE LM FUSRAP fact sheet</a> (October 2024 list of 20 active USACE sites), the June 2025 FUSRAP Stakeholder Report, and the March 2026 Site Management Guide. Locations checked against EPA SEMS/FRS. Data date 2026-11-25.</td></tr>
+        <tr><td>DOE Legacy Management</td><td><a href="https://gems.lm.doe.gov/arcgis/rest/services/Site_Features/MapServer/11">DOE GEMS, LM Sites (All), layer 11</a>, updated 2026-11-24, and the <a href="https://www.energy.gov/lm/lm-sites">DOE LM site list</a>. Checked 2026-11-25.</td></tr>
+        <tr><td>Navajo abandoned uranium mines</td><td><a href="https://geodata.epa.gov/arcgis/rest/services/Region9/NavajoNationAUMSiteScreening/MapServer">EPA Region 9 Navajo Nation AUM screening service</a> and the <a href="https://www.epa.gov/navajo-nation-uranium-cleanup">EPA Navajo uranium cleanup program</a>. Checked 2026-11-25. Count matches EPA's published count of 523.</td></tr>
+        <tr><td>U.S. sea disposal</td><td><a href="https://www.denix.osd.mil/arc/denix-files/sites/6/2016/03/10_FY09DEPARC_Sea_Disposal_DENIX.pdf">DoD FY2009 DERP report to Congress, Sea Disposal of Military Munitions</a>, figures 10-6 through 10-77, with the FY2007 appendix and the November 2016 report. Checked 2026-11-25.</td></tr>
+        <tr><td>Open burning / open detonation</td><td><a href="https://www.epa.gov/hwpermitting/current-open-burning-open-detonation-facilities">EPA current OB/OD facilities list</a>, table dated 2025-03-11. Permit PDFs from the <a href="https://www.epa.gov/hwpermitting/subpart-x-hazardous-waste-permits-treatment-explosive-wastes">Subpart X page</a>. Checked 2026-11-25. ICIS-AIR files dated 2026-11-22.</td></tr>
+        <tr><td>Canada</td><td>National Defence, Unexploded Explosive Ordnance (UXO) Sites, <a href="https://open.canada.ca/data/en/dataset/de4c9c42-40ea-4069-91e3-1951206e3b60">Open Government dataset</a>, plus primary Government of Canada pages for the ten added DND records. Place names from the NRCan Canadian Geographical Names Database. File last built 2026-11-23. <a href="https://open.canada.ca/en/open-government-licence-canada">Open Government Licence – Canada</a>.</td></tr>
+        <tr><td>Europe</td><td>EMODnet Human Activities, Dumped Munitions (CETMAR / EMODnet), CC BY 4.0. Metadata record: <a href="https://ows.emodnet-humanactivities.eu/geonetwork/srv/api/records/661aa259-8ea9-49ae-a39d-49685057b013">geonetwork</a>. Portal: <a href="https://emodnet.ec.europa.eu/en/human-activities">EMODnet Human Activities</a>. Country assignment uses <a href="https://www.marineregions.org/">Marine Regions</a> EEZ v12 (2023), Flanders Marine Institute (VLIZ), CC BY 4.0. The compact file is a processed copy and is not endorsed by EMODnet, CETMAR, or VLIZ.</td></tr>
+      </tbody>
+    </table></div>
+    <p>Methods write-up on the public project: <a href="https://dangerousmunitionsnearme.com/about.html">dangerousmunitionsnearme.com/about</a>. Schema: <a href="https://github.com/AwesomeGoy/dangerousmunitionsnearme.com/blob/main/data/SCHEMA.md">data/SCHEMA.md</a> in that repository. The extracts used to build these pages are in <span class="mono">sources/</span> in this draft.</p>
+
+    <h2>Update cadence</h2>
+    <div class="todo-box">
+      <p><span class="todo-tag">TODO</span> No standing update schedule is stated in the data files. Each layer above carries the date it was checked or built. A contracted refresh cycle — which layers, how often, and what a buyer receives between refreshes — has to be set by Donovan before a licence is offered.</p>
+    </div>
+    <p>Until that is set, the honest statement is the date on the file, not a promise of a monthly or quarterly feed.</p>
+    
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p class="disclaimer">The data is compiled from public records and is not a substitute for a site investigation.</p>
+      <p>Buried Risk Reports is a DBA of Red Pills of Freedom LLC (trade name registration pending).</p>
+      <p>Contact: <a href="mailto:dangerousmunitions@gmail.com">dangerousmunitions@gmail.com</a></p>
+      <p>Prepared by D.A. Williams. Figures on this draft are the counts in the public project <a href="https://dangerousmunitionsnearme.com">dangerousmunitionsnearme.com</a>, as read from that project's data files on 30 November 2026. This draft is not an official government document.</p>
+    </div>
+  </footer>
+</body>
+</html>
