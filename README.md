@@ -6,4 +6,4 @@ A data service by D.A. Williams of munitions and buried-hazard site records comp
 
 Contact: [dangerousmunitions@gmail.com](mailto:dangerousmunitions@gmail.com). Pricing is by request.
 
-The records come from the public project [dangerousmunitionsnearme.com](https://dangerousmunitionsnearme.com). This site is not an official government document.
+The records are compiled from official public sources named on the sources page. This site is not an official government document.
