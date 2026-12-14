@@ -3,7 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Sample report — Buried Risk Reports</title>
+  <title>Sample report BRR-SAMPLE-2026-11-30 | Buried Risk Reports</title>
+  <meta name="description" content="Ten sample records and coverage counts from the Buried Risk Reports file, dated 30 November 2026. A screening excerpt, not a Phase I environmental site assessment.">
   <style>
 :root { --ink:#1b1915; --muted:#5c564c; --line:#cfc6b8; --navy:#172a3a; }
 * { box-sizing: border-box; }
@@ -30,10 +31,12 @@ a { color:#8a3d32; }
   a { color:inherit; text-decoration:none; }
 }
 @page { size:letter; margin:0.65in; }
+tbody th { background: transparent; color: inherit; text-transform: none; letter-spacing: 0; font-size: inherit; font-weight: 400; }
+caption { text-align: left; color: var(--muted); font-size: 0.85rem; padding: 0 0 0.4rem; caption-side: top; }
 </style>
 </head>
 <body>
-<article>
+<main id="content"><article>
   <header class="mast">
     <p class="kicker">Sample · not a site investigation</p>
     <h1>Munitions and buried-hazard sites</h1>
@@ -52,18 +55,19 @@ a { color:#8a3d32; }
 
   <h2>2. Coverage counts</h2>
   <table>
-    <thead><tr><th>Layer</th><th class="num">Records</th><th>Date on the file</th></tr></thead>
+    <caption>Record counts by layer, with the date stored on each file.</caption>
+    <thead><tr><th scope="col">Layer</th><th scope="col" class="num">Records</th><th scope="col">Date on the file</th></tr></thead>
     <tbody>
-      <tr><td>FUDS properties (USACE, FY24)</td><td class="num">10,150</td><td>2026-11-25</td></tr>
-      <tr><td>FUDS properties with a munitions-response project</td><td class="num">1,493</td><td>2026-11-25</td></tr>
-      <tr><td>FUDS MRS polygons</td><td class="num">1,685</td><td>2026-11-25</td></tr>
-      <tr><td>Active USACE FUSRAP sites</td><td class="num">20</td><td>2026-11-25</td></tr>
-      <tr><td>DOE Legacy Management sites</td><td class="num">108</td><td>GEMS updated 2026-11-24; checked 2026-11-25</td></tr>
-      <tr><td>Navajo abandoned uranium mines</td><td class="num">523</td><td>2026-11-25</td></tr>
-      <tr><td>U.S. sea-disposal sites</td><td class="num">72</td><td>2026-11-25</td></tr>
-      <tr><td>EPA current OB/OD facilities</td><td class="num">64</td><td>List 2025-03-11; checked 2026-11-25</td></tr>
-      <tr><td>Canada UXO and DND records</td><td class="num">864</td><td>Built 2026-11-23</td></tr>
-      <tr><td>Europe dumped-munitions records</td><td class="num">9,737</td><td>Count in the compact file</td></tr>
+      <tr><th scope="row">FUDS properties (USACE, FY24)</th><td class="num">10,150</td><td>2026-11-25</td></tr>
+      <tr><th scope="row">FUDS properties with a munitions-response project</th><td class="num">1,493</td><td>2026-11-25</td></tr>
+      <tr><th scope="row">FUDS MRS polygons</th><td class="num">1,685</td><td>2026-11-25</td></tr>
+      <tr><th scope="row">Active USACE FUSRAP sites</th><td class="num">20</td><td>2026-11-25</td></tr>
+      <tr><th scope="row">DOE Legacy Management sites</th><td class="num">108</td><td>GEMS updated 2026-11-24; checked 2026-11-25</td></tr>
+      <tr><th scope="row">Navajo abandoned uranium mines</th><td class="num">523</td><td>2026-11-25</td></tr>
+      <tr><th scope="row">U.S. sea-disposal sites</th><td class="num">72</td><td>2026-11-25</td></tr>
+      <tr><th scope="row">EPA current OB/OD facilities</th><td class="num">64</td><td>List 2025-03-11; checked 2026-11-25</td></tr>
+      <tr><th scope="row">Canada UXO and DND records</th><td class="num">864</td><td>Built 2026-11-23</td></tr>
+      <tr><th scope="row">Europe dumped-munitions records</th><td class="num">9,737</td><td>Count in the compact file</td></tr>
     </tbody>
   </table>
   <p>Europe types: conventional 7,817, chemical 1,047, chemical and conventional 7, unknown 866. 8,322 point records cite OSPAR and are encounter reports, not designated dump sites.</p>
@@ -84,6 +88,6 @@ a { color:#8a3d32; }
     <p>Buried Risk Reports is a DBA of Red Pills of Freedom LLC (trade name registration pending).</p>
     <p>Sample report, 30 November 2026. Not an official U.S. government or Government of Canada document.</p>
   </div>
-</article>
+</article></main>
 </body>
 </html>

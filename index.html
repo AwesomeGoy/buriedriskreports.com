@@ -3,9 +3,133 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Buried Risk Reports</title>
+  <title>Buried Risk Reports: munitions and buried-hazard site records</title>
+  <meta name="description" content="Licensed data file of munitions and buried-hazard sites from U.S., Canadian and European public records, with official IDs, sources and coordinate warnings. Request a sample.">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/site.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://buriedriskreports.com/#organization",
+  "name": "Buried Risk Reports",
+  "url": "https://buriedriskreports.com/",
+  "description": "A data service that compiles munitions and buried-hazard site records from public sources for environmental-risk data firms, Phase I ESA consultants, insurers and lenders.",
+  "email": "dangerousmunitions@gmail.com",
+  "founder": {
+    "@type": "Person",
+    "name": "D.A. Williams",
+    "url": "https://azbotsmith.com"
+  },
+  "address": {
+    "@type": "PostalAddress",
+    "addressRegion": "AZ",
+    "addressCountry": "US"
+  },
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "sales",
+    "email": "dangerousmunitions@gmail.com"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "Buried Risk Reports munitions and buried-hazard site records",
+  "description": "Site records for formerly used defense sites, active FUSRAP sites, DOE Legacy Management sites, Navajo abandoned uranium mines, U.S. sea-disposal sites, EPA open-burning and open-detonation facilities, Canada UXO and DND records, and dumped-munitions records in European waters. Each record keeps its official identifier, source and coordinate status. Counts as of 30 November 2026.",
+  "url": "https://buriedriskreports.com/",
+  "creator": {
+    "@type": "Person",
+    "name": "D.A. Williams",
+    "url": "https://azbotsmith.com"
+  },
+  "publisher": {
+    "@id": "https://buriedriskreports.com/#organization"
+  },
+  "dateModified": "2026-11-30",
+  "keywords": [
+    "formerly used defense sites",
+    "FUDS",
+    "FUSRAP",
+    "unexploded ordnance",
+    "open burning open detonation",
+    "sea-disposed munitions",
+    "Phase I ESA",
+    "environmental risk data"
+  ],
+  "spatialCoverage": "United States, Canada, European waters",
+  "variableMeasured": [
+    "id",
+    "name",
+    "layer",
+    "place",
+    "coordinate_status",
+    "latitude",
+    "longitude",
+    "source_label",
+    "source_url",
+    "notes"
+  ],
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "name": "Sample of ten records (CSV)",
+      "encodingFormat": "text/csv",
+      "contentUrl": "https://buriedriskreports.com/downloads/sample-records.csv"
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What file formats and coordinate systems are included in a license?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Datasets are delivered as normalized CSV tables and GeoJSON spatial files in WGS84 (EPSG:4326), accompanied by a field dictionary, the source named on every record, and optional written summary reports matching the sample format."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How does Buried Risk Reports handle missing or inaccurate agency coordinates?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Official coordinates are audited against state boundaries and primary agency documents without guessing or shifting points to force a map pin. Records with missing coordinates, dummy 0, 0 values, place-name approximations, or out-of-state points remain listed with explicit status codes so automated radius searches do not trigger false positives."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does a Buried Risk Reports record replace a Phase I Environmental Site Assessment?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. The compilation is a structured public-record screening input for Phase I ESA consultants, environmental-risk data firms, insurers, and lenders. It is not a land survey, contamination boundary, or substitute for an on-site environmental investigation."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which public-record layers are covered in the compilation?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "As of November 30, 2026, the compilation covers 10,150 USACE FUDS properties, 1,685 simplified FUDS munitions-response polygons, 20 active USACE FUSRAP sites, 108 DOE Legacy Management sites, 523 Navajo abandoned uranium mines, 72 U.S. sea-disposal sites, 64 EPA open-burning and open-detonation facilities, 864 Canada UXO and DND records, and 9,737 European dumped-munitions records."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do commercial licensing and pricing work?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Licensing is quoted by request based on selected dataset layers, geographic scope, update cadence, and internal versus downstream redistribution rights. Underlying open-data attribution terms—including Open Government Licence – Canada and EMODnet CC BY 4.0—are preserved in every delivery."
+      }
+    }
+  ]
+}
+  </script>
 </head>
 <body>
   <a class="skip" href="#content">Skip to content</a>
@@ -29,20 +153,46 @@
   <main id="content">
     <div class="wrap">
       <header class="page-head">
-        <h1>Records of munitions and buried-hazard sites</h1>
-        <p class="lede">A data file, compiled by D.A. Williams from public records, for environmental-risk data firms, Phase I ESA consultants, insurers, and lenders.</p>
+        <h1>Where old munitions and buried hazards are on record</h1>
+        <p class="lede">A data file of munitions and buried-hazard sites from public records in the U.S., Canada and Europe. Each record keeps its official ID, its source, and a note when the official location is missing or wrong. Compiled by D.A. Williams for environmental-risk data firms, Phase I ESA consultants, insurers and lenders.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="mailto:dangerousmunitions@gmail.com?subject=Data%20sample%20request&amp;body=Firm%20and%20kind%20of%20work%3A%0D%0ALayers%20and%20geography%3A%0D%0AFile%2C%20written%20report%2C%20or%20both%3A">Request a data sample</a>
+          <a class="btn secondary" href="data.html#schema">Data schema and delivery</a>
+        </div>
       </header>
       
-    <div class="stats" aria-label="Coverage counts">
-      <div class="stat"><b>10,150</b><span>FUDS properties, USACE FY24</span></div>
-      <div class="stat"><b>1,685</b><span>FUDS munitions-response polygons</span></div>
-      <div class="stat"><b>20</b><span>Active USACE FUSRAP sites</span></div>
-      <div class="stat"><b>108</b><span>DOE Legacy Management sites</span></div>
-      <div class="stat"><b>523</b><span>Navajo abandoned uranium mines</span></div>
-      <div class="stat"><b>72</b><span>U.S. sea-disposal sites in the FY2009 DoD report</span></div>
-      <div class="stat"><b>864</b><span>Canada UXO and DND records</span></div>
-      <div class="stat"><b>9,737</b><span>Europe dumped-munitions records</span></div>
-    </div>
+    <section id="dataset-counts" aria-labelledby="dataset-counts-heading">
+      <h2 id="dataset-counts-heading">Records in This Compilation (As of November 30, 2026)</h2>
+      <dl class="stat-grid">
+        <div class="stat-card"><dt>USACE FUDS properties (FY24)</dt><dd>10,150</dd></div>
+        <div class="stat-card"><dt>FUDS munitions-response polygons (simplified)</dt><dd>1,685</dd></div>
+        <div class="stat-card"><dt>Active USACE FUSRAP sites</dt><dd>20</dd></div>
+        <div class="stat-card"><dt>DOE Legacy Management sites</dt><dd>108</dd></div>
+        <div class="stat-card"><dt>Navajo abandoned uranium mines</dt><dd>523</dd></div>
+        <div class="stat-card"><dt>U.S. sea-disposal sites (FY2009 DoD report)</dt><dd>72</dd></div>
+        <div class="stat-card"><dt>EPA open-burning / open-detonation facilities (60 permitted, 4 interim; dated 2025-03-11)</dt><dd>64</dd></div>
+        <div class="stat-card"><dt>Canada UXO and DND records</dt><dd>864</dd></div>
+        <div class="stat-card"><dt>Europe dumped-munitions records</dt><dd>9,737</dd></div>
+      </dl>
+    </section>
+
+    <section id="sample-record" aria-labelledby="sample-record-heading">
+      <h2 id="sample-record-heading">A sample record</h2>
+      <p>One record from the file, as it is stored. The latitude and longitude are blank because no official location was checked for this site. They are not zero and they are not guessed.</p>
+      <dl class="record">
+        <div><dt><code>id</code></dt><dd>fusrap-usace-joslyn-manufacturing-supply-company</dd></div>
+        <div><dt><code>name</code></dt><dd>Joslyn Manufacturing and Supply Company</dd></div>
+        <div><dt><code>layer</code></dt><dd>Active USACE FUSRAP</dd></div>
+        <div><dt><code>place</code></dt><dd>Fort Wayne, IN</dd></div>
+        <div><dt><code>coordinate_status</code></dt><dd>No checked location. Not mapped</dd></div>
+        <div><dt><code>latitude</code></dt><dd>blank</dd></div>
+        <div><dt><code>longitude</code></dt><dd>blank</dd></div>
+        <div><dt><code>source_label</code></dt><dd><a href="https://www.lrd.usace.army.mil/Missions/Projects/Display/Article/3613280/joslyn-manufacturing-site/">USACE Buffalo District project page</a></dd></div>
+        <div><dt><code>notes</code></dt><dd>Checked 2026-11-25. Record status: investigation complete, proposed plan in preparation. City is the city field on the record. Latitude and longitude are empty. DOE LM planned transfer year on the record: 2032.</dd></div>
+      </dl>
+      <p>See <a href="data.html#sample-records">all ten sample records</a>, the <a href="data.html#schema">column dictionary</a>, or the <a href="sample.html">sample report and CSV</a>.</p>
+    </section>
+
     <p class="muted">Also in this cut: EPA's current open-burning / open-detonation list, 64 facilities (60 permitted, 4 interim status). The EPA table is dated 2025-03-11.</p>
 
     <div class="split">
@@ -60,44 +210,52 @@
 
     <h2>Where published locations fail</h2>
     <p>A screen that trusts one published point inherits that point. In these files the published point is often missing. Sometimes it is not in the state the inventory lists. A place-name centroid is not a site boundary. A database hit is not a site investigation.</p>
-    <div class="table-wrap"><table>
+    <div class="table-wrap" tabindex="0" role="region" aria-label="Location facts taken from this compilation&#x27;s FUDS index, Canada file, sea-disposal file, FUSRAP file, and sour"><table>
       <caption>Location facts taken from this compilation's FUDS index, Canada file, sea-disposal file, FUSRAP file, and sources page. Check date 2026-11-25 unless a row says otherwise.</caption>
-      <thead><tr><th>What the official record did</th><th class="num">Count</th><th>What this compilation does</th></tr></thead>
+      <thead><tr><th scope="col">What the official record did</th><th scope="col" class="num">Count</th><th scope="col">What this compilation does</th></tr></thead>
       <tbody>
-        <tr><td>FUDS property with no usable official point, including 15 whose official coordinates were 0, 0</td><td class="num">1,303 of 10,150</td><td>Listed. No guessed point is added.</td></tr>
-        <tr><td>FUDS official point falls in a different state: Finley AFS Z-29 (listed in North Dakota; point falls in Nebraska) and Atlas S-3 (listed in Vermont; point and ID point to New York)</td><td class="num">2</td><td>Listed with a caution. Not mapped.</td></tr>
-        <tr><td>FUDS range whose official boundary is more than 50 km (31 miles) from the property point</td><td class="num">17</td><td>Kept as published. Not treated as a geocoding mistake.</td></tr>
-        <tr><td>FUDS munitions-response polygons, simplified by about 0.0008 degree and rounded to four decimals</td><td class="num">1,685</td><td>Served as a simplified polygon. Not survey-grade.</td></tr>
-        <tr><td>Active FUSRAP sites with no checked location: Joslyn Manufacturing and Supply Company, and DuPont Chambers Works</td><td class="num">2 of 20</td><td>Listed. Left off the map and out of distance calculations.</td></tr>
-        <tr><td>Canada records whose official UXO spreadsheet publishes no coordinate</td><td class="num">177 of 864</td><td>Latitude and longitude left blank.</td></tr>
-        <tr><td>Canada records with a coordinate. All of them are place-name approximations. The file records no exact site coordinate in this pass.</td><td class="num">687</td><td>Labeled place_name_approx. Not used as a surveyed footprint.</td></tr>
-        <tr><td>U.S. sea-disposal sites with no official point. Only HI-06 is mapped, at an approximate midpoint of a NOAA chart feature.</td><td class="num">71 of 72</td><td>List only, except that one approximate chart midpoint.</td></tr>
+        <tr><th scope="row">FUDS property with no usable official point, including 15 whose official coordinates were 0, 0</th><td class="num">1,303 of 10,150</td><td>Listed. No guessed point is added.</td></tr>
+        <tr><th scope="row">FUDS official point falls in a different state: Finley AFS Z-29 (listed in North Dakota; point falls in Nebraska) and Atlas S-3 (listed in Vermont; point and ID point to New York)</th><td class="num">2</td><td>Listed with a caution. Not mapped.</td></tr>
+        <tr><th scope="row">FUDS range whose official boundary is more than 50 km (31 miles) from the property point</th><td class="num">17</td><td>Kept as published. Not treated as a geocoding mistake.</td></tr>
+        <tr><th scope="row">FUDS munitions-response polygons, simplified by about 0.0008 degree and rounded to four decimals</th><td class="num">1,685</td><td>Served as a simplified polygon. Not survey-grade.</td></tr>
+        <tr><th scope="row">Active FUSRAP sites with no checked location: Joslyn Manufacturing and Supply Company, and DuPont Chambers Works</th><td class="num">2 of 20</td><td>Listed. Left off the map and out of distance calculations.</td></tr>
+        <tr><th scope="row">Canada records whose official UXO spreadsheet publishes no coordinate</th><td class="num">177 of 864</td><td>Latitude and longitude left blank.</td></tr>
+        <tr><th scope="row">Canada records with a coordinate. All of them are place-name approximations. The file records no exact site coordinate in this pass.</th><td class="num">687</td><td>Labeled place_name_approx. Not used as a surveyed footprint.</td></tr>
+        <tr><th scope="row">U.S. sea-disposal sites with no official point. Only HI-06 is mapped, at an approximate midpoint of a NOAA chart feature.</th><td class="num">71 of 72</td><td>List only, except that one approximate chart midpoint.</td></tr>
       </tbody>
     </table></div>
     <p>Canada's published "Closed" label does not mean a site is clear of unexploded ordnance. Canada notes on this site, citing the <a href="https://www.canada.ca/en/department-national-defence/services/uxo/uxo-program.html">DND UXO Legacy Sites Program page</a>, say that sites with no or low UXO risk may be administratively closed, that those sites can be reopened, and that no technology available today guarantees all UXO on a site have been located and removed.</p>
 
     <h2>Why location accuracy matters</h2>
     <p>A radius search or a proximity score uses the published point. If that point is missing, shared, or miles from the site, the wrong properties are flagged, or a real site is missed. The figures below are from the agencies that publish the points, and from two incident records. No single current error rate for Facility Registry Service coordinates as a whole, and no recent measured positional audit of the FUDS GIS points, was found. Those gaps stay gaps.</p>
-    <div class="table-wrap"><table>
+    <div class="table-wrap" tabindex="0" role="region" aria-label="Official location defects and two incident records"><table>
       <caption>Official location defects and two incident records. Sources are the documents named in the Nov 30, 2026 research notes. This table is not a market-size claim and not a statement about any vendor relationship.</caption>
-      <thead><tr><th>What was documented</th><th>Figure</th><th>Source</th></tr></thead>
+      <thead><tr><th scope="col">What was documented</th><th scope="col">Figure</th><th scope="col">Source</th></tr></thead>
       <tbody>
-        <tr><td>Facility Registry Service accuracy score when the collection method is missing</td><td>Can default to 17,400 meters, described as ZIP-centroid quality. Coordinates can also fail ZIP, city, county, and state checks.</td><td><a href="https://www.epa.gov/sites/default/files/2015-09/documents/frs_representative_point_processing.pdf">EPA, FRS representative-point processing</a>; <a href="https://www.epa.gov/system/files/documents/2021-08/facility-registry-service-best-pick-processing-v-2.0.pdf">Best Pick Processing v2.0</a> (2021)</td></tr>
-        <tr><td>TRI facility coordinates EPA revised by hand</td><td>Of 63,832 TRI reporting facilities from 1988 through 2022, 2,068 (3 percent) were revised manually because coordinates were transposed or failed a map check. EPA stopped requiring facilities to report their own latitude and longitude before reporting year 2005, citing transposed digits, latitude swapped with longitude, lack of precision, and non-reporting. For 2022 off-site receiving facilities, 32 percent still needed a manual satellite location and 4 percent had none.</td><td><a href="https://www.epa.gov/system/files/documents/2024-03/technical-appendix-d-locational-v2.3.12.pdf">EPA RSEI Technical Appendix D, v2.3.12</a>, revised March 1, 2024</td></tr>
-        <tr><td>Superfund locations transposed into the wrong hemisphere</td><td>EPA officials told GAO that some site coordinates were inaccurately transposed in CERCLIS and that some of those errors carried into SEMS, so sites in the western hemisphere appeared in the eastern hemisphere. GAO also reported that SEMS does not document specific boundary locations.</td><td><a href="https://www.gao.gov/products/gao-19-123">GAO-19-123</a>, January 2019</td></tr>
-        <tr><td>Two nuclear tests, two atolls, one published coordinate</td><td>Castle Bravo (Bikini Atoll, Feb 28, 1954) and Cactus (Enewetak Atoll, May 5, 1958) are both listed at 11.697130, 165.274200.</td><td><a href="https://nnss.gov/wp-content/uploads/2023/08/DOE_NV-209_Rev16.pdf">DOE/NV-209 Rev. 16</a>, checked Nov 30, 2026</td></tr>
-        <tr><td>Federal real-property coordinates. This inventory is not a hazardous-site list.</td><td>About 20 percent of FY2024 FRPP buildings had latitude and longitude that did not match their reported ZIP codes. A separate audit found 1,754 properties submitted with identical dummy coordinates in the Pacific Ocean.</td><td><a href="https://www.gao.gov/products/gao-26-107968">GAO-26-107968</a>, published June 8, 2026; <a href="https://www.gsaig.gov/sites/default/files/audit-reports/A240028%20Final%20Report.pdf">GSA OIG A240028</a>, Sept 30, 2024</td></tr>
-        <tr><td>Documented civilian encounters with old U.S. ordnance</td><td>126 incidents. 39 of them caused 67 deaths. 64 of them caused 137 injuries. They occurred on former and active ranges, including FUDS.</td><td><a href="https://www.epa.gov/sites/default/files/documents/2001uxoreport.pdf">EPA/DPRA, UXO Incident Report Rev. 1</a></td></tr>
-        <tr><td>Sea-dumped munitions found away from the documented dump</td><td>Three New Jersey clam-dredge exposures to sulfur mustard, in 2016, 2017, and 2023. CDC states that dumped munitions’ locations are largely unknown and potentially far from their originally documented dump site.</td><td><a href="https://www.cdc.gov/mmwr/volumes/75/wr/mm7508a3.htm">CDC MMWR, March 5, 2026</a></td></tr>
+        <tr><th scope="row">Facility Registry Service accuracy score when the collection method is missing</th><td>Can default to 17,400 meters, described as ZIP-centroid quality. Coordinates can also fail ZIP, city, county, and state checks.</td><td><a href="https://www.epa.gov/sites/default/files/2015-09/documents/frs_representative_point_processing.pdf">EPA, FRS representative-point processing</a>; <a href="https://www.epa.gov/system/files/documents/2021-08/facility-registry-service-best-pick-processing-v-2.0.pdf">Best Pick Processing v2.0</a> (2021)</td></tr>
+        <tr><th scope="row">TRI facility coordinates EPA revised by hand</th><td>Of 63,832 TRI reporting facilities from 1988 through 2022, 2,068 (3 percent) were revised manually because coordinates were transposed or failed a map check. EPA stopped requiring facilities to report their own latitude and longitude before reporting year 2005, citing transposed digits, latitude swapped with longitude, lack of precision, and non-reporting. For 2022 off-site receiving facilities, 32 percent still needed a manual satellite location and 4 percent had none.</td><td><a href="https://www.epa.gov/system/files/documents/2024-03/technical-appendix-d-locational-v2.3.12.pdf">EPA RSEI Technical Appendix D, v2.3.12</a>, revised March 1, 2024</td></tr>
+        <tr><th scope="row">Superfund locations transposed into the wrong hemisphere</th><td>EPA officials told GAO that some site coordinates were inaccurately transposed in CERCLIS and that some of those errors carried into SEMS, so sites in the western hemisphere appeared in the eastern hemisphere. GAO also reported that SEMS does not document specific boundary locations.</td><td><a href="https://www.gao.gov/products/gao-19-123">GAO-19-123</a>, January 2019</td></tr>
+        <tr><th scope="row">Two nuclear tests, two atolls, one published coordinate</th><td>Castle Bravo (Bikini Atoll, Feb 28, 1954) and Cactus (Enewetak Atoll, May 5, 1958) are both listed at 11.697130, 165.274200.</td><td><a href="https://nnss.gov/wp-content/uploads/2023/08/DOE_NV-209_Rev16.pdf">DOE/NV-209 Rev. 16</a>, checked Nov 30, 2026</td></tr>
+        <tr><th scope="row">Federal real-property coordinates. This inventory is not a hazardous-site list.</th><td>About 20 percent of FY2024 FRPP buildings had latitude and longitude that did not match their reported ZIP codes. A separate audit found 1,754 properties submitted with identical dummy coordinates in the Pacific Ocean.</td><td><a href="https://www.gao.gov/products/gao-26-107968">GAO-26-107968</a>, published June 8, 2026; <a href="https://www.gsaig.gov/sites/default/files/audit-reports/A240028%20Final%20Report.pdf">GSA OIG A240028</a>, Sept 30, 2024</td></tr>
+        <tr><th scope="row">Documented civilian encounters with old U.S. ordnance</th><td>126 incidents. 39 of them caused 67 deaths. 64 of them caused 137 injuries. They occurred on former and active ranges, including FUDS.</td><td><a href="https://www.epa.gov/sites/default/files/documents/2001uxoreport.pdf">EPA/DPRA, UXO Incident Report Rev. 1</a></td></tr>
+        <tr><th scope="row">Sea-dumped munitions found away from the documented dump</th><td>Three New Jersey clam-dredge exposures to sulfur mustard, in 2016, 2017, and 2023. CDC states that dumped munitions’ locations are largely unknown and potentially far from their originally documented dump site.</td><td><a href="https://www.cdc.gov/mmwr/volumes/75/wr/mm7508a3.htm">CDC MMWR, March 5, 2026</a></td></tr>
       </tbody>
     </table></div>
-    <p>USACE says FUDS GIS coordinates do not reflect exact project locations and serve as a general geographic reference point (<a href="https://www.usace.army.mil/Media/Fact-Sheets/Fact-Sheets-View/Article/1977117/formerly-used-defense-sites-fuds-geographic-information-system-gis-reference-sh/">FUDS GIS reference sheet</a>). One published property-insurance data dictionary grades Superfund proximity inside 5,280 feet and brownfields inside 2,600 feet (<a href="https://help.britecore.com/hc/en-us/articles/31886097476755-Hazard-Hub-Data-Dictionary">BriteCore, Hazard Hub Data Dictionary</a>). A point that is miles off changes which addresses fall inside a window that tight. For the Staten Island Warehouse, EPA FRS registry 110072268168 is published at 40.6463, −74.0897; this compilation's coordinate note judged that point about 4.5 km east of the Port Richmond site (<a href="https://frs-public.epa.gov/ords/frs_public2/frs_rest_services.get_facilities?registry_id=110072268168&amp;output=JSON">FRS record</a>).</p>
+    <p>USACE says FUDS GIS coordinates do not reflect exact project locations and serve as a general geographic reference point (<a href="https://www.usace.army.mil/Media/Fact-Sheets/Fact-Sheets-View/Article/1977117/formerly-used-defense-sites-fuds-geographic-information-system-gis-reference-sh/">FUDS GIS reference sheet</a>). One published property-insurance data dictionary grades Superfund proximity inside 5,280 feet and brownfields inside 2,600 feet (<a href="https://help.britecore.com/hc/en-us/articles/31886097476755-Hazard-Hub-Data-Dictionary">BriteCore, Hazard Hub Data Dictionary</a>). A point that is miles off changes which addresses fall inside a window that tight. For the Staten Island Warehouse, EPA FRS registry 110072268168 is published at 40.6463, -74.0897; this compilation's coordinate note judged that point about 4.5 km east of the Port Richmond site (<a href="https://frs-public.epa.gov/ords/frs_public2/frs_rest_services.get_facilities?registry_id=110072268168&amp;output=JSON">EPA Facility Registry Service record 110072268168</a>).</p>
     <p>Checking a published coordinate against another official source is records work. It is not a land survey.</p>
+    <section id="faq" aria-labelledby="faq-heading">
+      <h2 id="faq-heading">Frequently Asked Questions</h2>
+      <details><summary>What file formats and coordinate systems are included in a license?</summary><p>Datasets are delivered as normalized CSV tables and GeoJSON spatial files in WGS84 (EPSG:4326), accompanied by a field dictionary, the source named on every record, and optional written summary reports matching the sample format.</p></details>
+      <details><summary>How does Buried Risk Reports handle missing or inaccurate agency coordinates?</summary><p>Official coordinates are audited against state boundaries and primary agency documents without guessing or shifting points to force a map pin. Records with missing coordinates, dummy 0, 0 values, place-name approximations, or out-of-state points remain listed with explicit status codes so automated radius searches do not trigger false positives.</p></details>
+      <details><summary>Does a Buried Risk Reports record replace a Phase I Environmental Site Assessment?</summary><p>No. The compilation is a structured public-record screening input for Phase I ESA consultants, environmental-risk data firms, insurers, and lenders. It is not a land survey, contamination boundary, or substitute for an on-site environmental investigation.</p></details>
+      <details><summary>Which public-record layers are covered in the compilation?</summary><p>As of November 30, 2026, the compilation covers 10,150 USACE FUDS properties, 1,685 simplified FUDS munitions-response polygons, 20 active USACE FUSRAP sites, 108 DOE Legacy Management sites, 523 Navajo abandoned uranium mines, 72 U.S. sea-disposal sites, 64 EPA open-burning and open-detonation facilities, 864 Canada UXO and DND records, and 9,737 European dumped-munitions records.</p></details>
+      <details><summary>How do commercial licensing and pricing work?</summary><p>Licensing is quoted by request based on selected dataset layers, geographic scope, update cadence, and internal versus downstream redistribution rights. Underlying open-data attribution terms—including Open Government Licence – Canada and EMODnet CC BY 4.0—are preserved in every delivery.</p></details>
+    </section>
     <p>Contact: <a href="mailto:dangerousmunitions@gmail.com">dangerousmunitions@gmail.com</a>. Pricing is by request.</p>
     <div class="actions">
       <a class="btn" href="data.html">Counts and sample records</a>
       <a class="btn secondary" href="sample.html">Sample report</a>
-      <a class="btn secondary" href="mailto:dangerousmunitions@gmail.com">Contact us for pricing</a>
+      <a class="btn secondary" href="mailto:dangerousmunitions@gmail.com">Email us for pricing</a>
     </div>
     
     </div>
@@ -107,7 +265,7 @@
       <p class="disclaimer">The data is compiled from public records and is not a substitute for a site investigation.</p>
       <p>Buried Risk Reports is a DBA of Red Pills of Freedom LLC (trade name registration pending).</p>
       <p>Contact: <a href="mailto:dangerousmunitions@gmail.com">dangerousmunitions@gmail.com</a></p>
-      <p>Prepared by D.A. Williams. Figures on this site are the counts in this compilation's data files as of 30 November 2026. This site is not an official government document.</p>
+      <p>Prepared by D.A. Williams (<a href="https://azbotsmith.com">azbotsmith.com</a>). Figures on this site are the counts in this compilation's data files as of 30 November 2026. This site is not an official government document.</p>
     </div>
   </footer>
 </body>

@@ -236,3 +236,23 @@ code, .mono { font-family: var(--mono); font-size: 0.86em; }
   .stat b { font-size: 1.45rem; }
   th, td { padding: 0.45rem 0.5rem; }
 }
+
+/* preview-brr-rebuild-20261214 */
+tbody th { background: transparent; color: inherit; font-weight: 400; font-size: inherit; letter-spacing: 0; text-transform: none; }
+tr:last-child th { border-bottom: 0; }
+.btn-primary { background: var(--rust); border-color: var(--rust); color: #fff; font-weight: 600; font-size: 1.1rem; padding: 0.75rem 1.3rem; }
+.btn-primary:hover { background: #6d2e26; border-color: #6d2e26; color: #fff; }
+.stat-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.75rem; margin: 1rem 0 0.6rem; }
+.stat-card { background: var(--sheet); border: 1px solid var(--line); padding: 0.85rem 0.9rem 0.75rem; display: flex; flex-direction: column-reverse; justify-content: flex-end; }
+.stat-card dt { color: var(--muted); font-size: 0.86rem; line-height: 1.35; margin-top: 0.35rem; }
+.stat-card dd { margin: 0; font-family: var(--serif); font-size: 1.7rem; letter-spacing: -0.02em; line-height: 1; }
+.record { background: var(--sheet); border: 1px solid var(--line); padding: 0.4rem 1rem; margin: 0.8rem 0; }
+.record > div { display: grid; grid-template-columns: 11rem 1fr; gap: 0.2rem 1rem; padding: 0.45rem 0; border-bottom: 1px solid var(--line); }
+.record > div:last-child { border-bottom: 0; }
+.record dt { color: var(--muted); }
+.record dd { margin: 0; overflow-wrap: anywhere; }
+#faq details { background: var(--sheet); border: 1px solid var(--line); padding: 0.1rem 1rem; margin: 0.5rem 0; }
+#faq summary { cursor: pointer; padding: 0.65rem 0; font-weight: 600; }
+#faq details p { margin: 0 0 0.8rem; }
+@media (max-width: 900px) { .stat-grid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 640px) { .stat-grid { grid-template-columns: 1fr; } .record > div { grid-template-columns: 1fr; } .btn { max-width: 100%; } }
