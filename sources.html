@@ -17,39 +17,51 @@
         <small>Munitions and buried-hazard site records</small>
       </a>
       <nav aria-label="Primary">
-        <a href="index.html">Home</a>
-        <a href="data.html">Data</a>
-        <a href="sample.html">Sample</a>
-        <a href="sources.html" aria-current="page">Sources</a>
-        <a href="licensing.html">Licensing</a>
-        <a href="about.html">About</a>
-        <a href="contact.html">Contact</a>
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="data.html">Data</a></li>
+          <li><a href="sample.html">Sample</a></li>
+          <li><a href="sources.html" aria-current="page">Sources</a></li>
+          <li><a href="licensing.html">Licensing</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
       </nav>
     </div>
   </header>
   <main id="content">
     <div class="wrap">
       <header class="page-head">
+        <p class="eyebrow">Methodology and sources</p>
         <h1>How it is sourced</h1>
-        <p class="lede">Official and primary sources, the three verification labels, and the dates stored on each layer.</p>
+        <p class="lead lede">Official and primary sources, the three verification labels, and the dates stored on each layer.</p>
       </header>
       
     <h2>How a record is checked</h2>
     <p>This compilation's schema uses three labels. They are copied here without a looser reading:</p>
-    <ul>
-      <li><strong>Verified.</strong> The listed facts were confirmed from official or other allowed primary sources.</li>
-      <li><strong>Partly verified.</strong> Official identity (and usually an EPA listing, permit notice, or documented incident) is confirmed, but inventory, current operations, some dates, or some incident details remain incomplete, or a notice was read only as a reproduction of an official text.</li>
-      <li><strong>Unverified.</strong> A claim was recorded but not confirmed against a primary source.</li>
-    </ul>
-    <p>Blank fields mean no source was found. A blank is not a zero and not a no. The Canada file labels all 864 records partly verified: the official identity is confirmed, and the inventory does not publish a surveyed location.</p>
+    <div class="table-wrap table-wrapper" tabindex="0" role="region" aria-label="The three verification labels, what each means, and the recommended due-diligence action"><table>
+      <caption>The three verification labels used in this compilation, with the recommended due-diligence action for each.</caption>
+      <thead><tr><th scope="col">Label</th><th scope="col">What it means</th><th scope="col">Recommended due-diligence action</th></tr></thead>
+      <tbody>
+        <tr><th scope="row"><span class="badge badge-verified">Verified</span></th><td>The listed facts were confirmed from official or other allowed primary sources.</td><td>Standard GIS proximity screening.</td></tr>
+        <tr><th scope="row"><span class="badge badge-partly">Partly verified</span></th><td>Official identity (and usually an EPA listing, permit notice, or documented incident) is confirmed, but inventory, current operations, some dates, or some incident details remain incomplete, or a notice was read only as a reproduction of an official text.</td><td>Flag for manual parcel, state-archive, or regulatory docket review.</td></tr>
+        <tr><th scope="row"><span class="badge badge-unverified">Unverified</span></th><td>A claim was recorded but not confirmed against a primary source.</td><td>Treat as historical context requiring primary file verification.</td></tr>
+      </tbody>
+    </table></div>
+    <p>Blank fields mean no source was found. A blank is not a zero and not a no. The Canada file labels all 864 records <span class="badge badge-partly">Partly verified</span>: the official identity is confirmed, and the inventory does not publish a surveyed location.</p>
     <p>Preferred sources for this compilation are EPA and state environmental records, GAO, the DoD Inspector General, DTIC, Army and other official releases, court filings, AP, Reuters, and local news.</p>
 
     <h2>Coordinates</h2>
     <p>For the U.S. open-burning facilities, latitude and longitude are EPA Facility Registry Service LATITUDE83 and LONGITUDE83 for the site's RCRA ID when FRS has them. Collection method and accuracy are kept when FRS provides them. Coordinates are not guessed and are not manually offset.</p>
     <p>FUDS points and polygons come from the USACE FUDS Data map service. Polygons in this compilation are simplified, about 0.0008 degree tolerance, rounded to four decimals, and are not survey-grade. FUSRAP points are shown only where a location was checked. Canada points are official geographic-name points, not site footprints, and only when one official name matches.</p>
+    <h3>Coordinate rules</h3>
+    <ul>
+      <li>Missing, zeroed, or wrong-state coordinates are never guessed or snapped to a map.</li>
+      <li>Records without usable coordinates stay blank and carry a coordinate status note.</li>
+    </ul>
 
     <h2>Primary sources for this cut</h2>
-    <div class="table-wrap" tabindex="0" role="region" aria-label="Primary source for each layer in this cut, with the check dates stored in the data files"><table>
+    <div class="table-wrap table-wrapper" tabindex="0" role="region" aria-label="Primary source for each layer in this cut, with the check dates stored in the data files"><table>
       <caption>Primary source for each layer in this cut, with the check dates stored in the data files.</caption>
       <thead><tr><th scope="col">Layer</th><th scope="col">Source</th></tr></thead>
       <tbody>
@@ -71,11 +83,15 @@
     </div>
   </main>
   <footer class="site-footer">
-    <div class="wrap">
-      <p class="disclaimer">The data is compiled from public records and is not a substitute for a site investigation.</p>
-      <p>Buried Risk Reports is a DBA of Red Pills of Freedom LLC (trade name registration pending).</p>
-      <p>Contact: <a href="mailto:dangerousmunitions@gmail.com">dangerousmunitions@gmail.com</a></p>
-      <p>Prepared by D.A. Williams (<a href="https://azbotsmith.com">azbotsmith.com</a>). Figures on this site are the counts in this compilation's data files as of 30 November 2026. This site is not an official government document.</p>
+    <div class="wrap footer-inner">
+      <div class="footer-col">
+        <p class="disclaimer">The data is compiled from public records and is not a substitute for a site investigation.</p>
+        <p>Prepared by D.A. Williams (<a href="https://azbotsmith.com">azbotsmith.com</a>). Figures on this site are the counts in this compilation's data files as of 30 November 2026. This site is not an official government document.</p>
+      </div>
+      <div class="footer-col">
+        <p>Buried Risk Reports is a DBA of Red Pills of Freedom LLC (trade name registration pending).</p>
+        <p>Contact: <a href="mailto:dangerousmunitions@gmail.com">dangerousmunitions@gmail.com</a></p>
+      </div>
     </div>
   </footer>
 </body>

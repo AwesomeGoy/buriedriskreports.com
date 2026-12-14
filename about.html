@@ -17,44 +17,64 @@
         <small>Munitions and buried-hazard site records</small>
       </a>
       <nav aria-label="Primary">
-        <a href="index.html">Home</a>
-        <a href="data.html">Data</a>
-        <a href="sample.html">Sample</a>
-        <a href="sources.html">Sources</a>
-        <a href="licensing.html">Licensing</a>
-        <a href="about.html" aria-current="page">About</a>
-        <a href="contact.html">Contact</a>
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="data.html">Data</a></li>
+          <li><a href="sample.html">Sample</a></li>
+          <li><a href="sources.html">Sources</a></li>
+          <li><a href="licensing.html">Licensing</a></li>
+          <li><a href="about.html" aria-current="page">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
       </nav>
     </div>
   </header>
   <main id="content">
     <div class="wrap">
       <header class="page-head">
+        <p class="eyebrow">Company &amp; Governance</p>
         <h1>About</h1>
-        <p class="lede">D.A. Williams, Arizona. The records are compiled from official public sources.</p>
+        <p class="lead lede">D.A. Williams, Arizona. The records are compiled from official public sources.</p>
       </header>
       
     <p>Buried Risk Reports is a data service from D.A. Williams (Donovan Williams), Arizona. The records are compiled from official public sources, including the U.S. Army Corps of Engineers, EPA, and other agencies named on the sources page. This site is not an official government document.</p>
-    <p>Byline: D.A. Williams.</p>
+    <dl class="meta-grid">
+      <div><dt>Byline</dt><dd>D.A. Williams</dd></div>
+      <div><dt>Location</dt><dd>Arizona</dd></div>
+      <div><dt>Data basis</dt><dd>Official public sources, named on the <a href="sources.html">sources page</a></dd></div>
+      <div><dt>Contact</dt><dd><a href="mailto:dangerousmunitions@gmail.com">dangerousmunitions@gmail.com</a></dd></div>
+    </dl>
     <p>How each record is checked, the three verification labels, and the primary source for each layer are on the <a href="sources.html">sources page</a>. The file columns, coordinate status values and delivery are described in the <a href="data.html#schema">data schema and delivery</a> section.</p>
+    <h2>Why we built this</h2>
+    <p>Environmental due diligence depends on reliable spatial screening, yet public hazard records can contain missing coordinates, default (0, 0) placeholders, out-of-state points, and fields that differ from one source to the next. A screen that trusts a missing, placeholder or misplaced point can miss a site or flag the wrong properties during Phase I environmental site assessment work and in insurance and lending reviews. Buried Risk Reports keeps every record in the layers it covers and flags coordinate and verification problems instead of guessing.</p>
+    <p>Every record carries a coordinate status, such as official point, approximate, not mapped, or no checked location, and one of three verification labels.</p>
+    <h2>Updates</h2>
+    <p>There is no fixed update schedule. Records are re-checked periodically, and each record carries its own last-checked date.</p>
     <h2>Legal name</h2>
     <p>Buried Risk Reports is a DBA of Red Pills of Freedom LLC (trade name registration pending).</p>
     <p>The Arizona trade name application was filed November 30, 2026 and is under review.</p>
-    <h2>What this site is not</h2>
-    <ul>
-      <li>Not a Phase I environmental site assessment and not a substitute for one.</li>
-      <li>Not a claim that a mapped point is the boundary of contamination.</li>
-      <li>Not a customer list. No firm is named here as a client.</li>
-    </ul>
+    <div class="notice-box">
+      <h2>Scope and disclaimer</h2>
+      <p>Buried Risk Reports is an independent public-records compilation. Buried Risk Reports and Red Pills of Freedom LLC are not affiliated with any government agency, including the U.S. Department of Defense, U.S. Army Corps of Engineers, U.S. Environmental Protection Agency, U.S. Department of Energy, or any foreign government agency. The data is a reference layer for desktop screening and is not a Phase I ESA, land survey, geophysical investigation, or legal determination.</p>
+      <p>This site also makes two limits explicit:</p>
+      <ul>
+        <li>It does not claim that a mapped point is the boundary of contamination.</li>
+        <li>It is not a customer list. No firm is named here as a client.</li>
+      </ul>
+    </div>
     
     </div>
   </main>
   <footer class="site-footer">
-    <div class="wrap">
-      <p class="disclaimer">The data is compiled from public records and is not a substitute for a site investigation.</p>
-      <p>Buried Risk Reports is a DBA of Red Pills of Freedom LLC (trade name registration pending).</p>
-      <p>Contact: <a href="mailto:dangerousmunitions@gmail.com">dangerousmunitions@gmail.com</a></p>
-      <p>Prepared by D.A. Williams. Figures on this site are the counts in this compilation's data files as of 30 November 2026. This site is not an official government document.</p>
+    <div class="wrap footer-inner">
+      <div class="footer-col">
+        <p class="disclaimer">The data is compiled from public records and is not a substitute for a site investigation.</p>
+        <p>Prepared by D.A. Williams. Figures on this site are the counts in this compilation's data files as of 30 November 2026. This site is not an official government document.</p>
+      </div>
+      <div class="footer-col">
+        <p>Buried Risk Reports is a DBA of Red Pills of Freedom LLC (trade name registration pending).</p>
+        <p>Contact: <a href="mailto:dangerousmunitions@gmail.com">dangerousmunitions@gmail.com</a></p>
+      </div>
     </div>
   </footer>
 </body>

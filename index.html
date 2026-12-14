@@ -140,21 +140,24 @@
         <small>Munitions and buried-hazard site records</small>
       </a>
       <nav aria-label="Primary">
-        <a href="index.html" aria-current="page">Home</a>
-        <a href="data.html">Data</a>
-        <a href="sample.html">Sample</a>
-        <a href="sources.html">Sources</a>
-        <a href="licensing.html">Licensing</a>
-        <a href="about.html">About</a>
-        <a href="contact.html">Contact</a>
+        <ul class="nav-list">
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="data.html">Data</a></li>
+          <li><a href="sample.html">Sample</a></li>
+          <li><a href="sources.html">Sources</a></li>
+          <li><a href="licensing.html">Licensing</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
       </nav>
     </div>
   </header>
   <main id="content">
     <div class="wrap">
       <header class="page-head">
+        <p class="eyebrow">Munitions and buried-hazard records</p>
         <h1>Where old munitions and buried hazards are on record</h1>
-        <p class="lede">A data file of munitions and buried-hazard sites from public records in the U.S., Canada and Europe. Each record keeps its official ID, its source, and a note when the official location is missing or wrong. Compiled by D.A. Williams for environmental-risk data firms, Phase I ESA consultants, insurers and lenders.</p>
+        <p class="lead lede">A data file of munitions and buried-hazard sites from public records in the U.S., Canada and Europe. Each record keeps its official ID, its source, and a note when the official location is missing or wrong. Compiled by D.A. Williams for environmental-risk data firms, Phase I ESA consultants, insurers and lenders.</p>
         <div class="actions">
           <a class="btn btn-primary" href="mailto:dangerousmunitions@gmail.com?subject=Data%20sample%20request&amp;body=Firm%20and%20kind%20of%20work%3A%0D%0ALayers%20and%20geography%3A%0D%0AFile%2C%20written%20report%2C%20or%20both%3A">Request a data sample</a>
           <a class="btn secondary" href="data.html#schema">Data schema and delivery</a>
@@ -210,7 +213,7 @@
 
     <h2>Where published locations fail</h2>
     <p>A screen that trusts one published point inherits that point. In these files the published point is often missing. Sometimes it is not in the state the inventory lists. A place-name centroid is not a site boundary. A database hit is not a site investigation.</p>
-    <div class="table-wrap" tabindex="0" role="region" aria-label="Location facts taken from this compilation&#x27;s FUDS index, Canada file, sea-disposal file, FUSRAP file, and sour"><table>
+    <div class="table-wrap table-wrapper" tabindex="0" role="region" aria-label="Location facts taken from this compilation&#x27;s FUDS index, Canada file, sea-disposal file, FUSRAP file, and sour"><table>
       <caption>Location facts taken from this compilation's FUDS index, Canada file, sea-disposal file, FUSRAP file, and sources page. Check date 2026-11-25 unless a row says otherwise.</caption>
       <thead><tr><th scope="col">What the official record did</th><th scope="col" class="num">Count</th><th scope="col">What this compilation does</th></tr></thead>
       <tbody>
@@ -228,7 +231,7 @@
 
     <h2>Why location accuracy matters</h2>
     <p>A radius search or a proximity score uses the published point. If that point is missing, shared, or miles from the site, the wrong properties are flagged, or a real site is missed. The figures below are from the agencies that publish the points, and from two incident records. No single current error rate for Facility Registry Service coordinates as a whole, and no recent measured positional audit of the FUDS GIS points, was found. Those gaps stay gaps.</p>
-    <div class="table-wrap" tabindex="0" role="region" aria-label="Official location defects and two incident records"><table>
+    <div class="table-wrap table-wrapper" tabindex="0" role="region" aria-label="Official location defects and two incident records"><table>
       <caption>Official location defects and two incident records. Sources are the documents named in the Nov 30, 2026 research notes. This table is not a market-size claim and not a statement about any vendor relationship.</caption>
       <thead><tr><th scope="col">What was documented</th><th scope="col">Figure</th><th scope="col">Source</th></tr></thead>
       <tbody>
@@ -242,7 +245,7 @@
       </tbody>
     </table></div>
     <p>USACE says FUDS GIS coordinates do not reflect exact project locations and serve as a general geographic reference point (<a href="https://www.usace.army.mil/Media/Fact-Sheets/Fact-Sheets-View/Article/1977117/formerly-used-defense-sites-fuds-geographic-information-system-gis-reference-sh/">FUDS GIS reference sheet</a>). One published property-insurance data dictionary grades Superfund proximity inside 5,280 feet and brownfields inside 2,600 feet (<a href="https://help.britecore.com/hc/en-us/articles/31886097476755-Hazard-Hub-Data-Dictionary">BriteCore, Hazard Hub Data Dictionary</a>). A point that is miles off changes which addresses fall inside a window that tight. For the Staten Island Warehouse, EPA FRS registry 110072268168 is published at 40.6463, -74.0897; this compilation's coordinate note judged that point about 4.5 km east of the Port Richmond site (<a href="https://frs-public.epa.gov/ords/frs_public2/frs_rest_services.get_facilities?registry_id=110072268168&amp;output=JSON">EPA Facility Registry Service record 110072268168</a>).</p>
-    <p>Checking a published coordinate against another official source is records work. It is not a land survey.</p>
+    <div class="notice-box"><p>Checking a published coordinate against another official source is records work. It is not a land survey.</p></div>
     <section id="faq" aria-labelledby="faq-heading">
       <h2 id="faq-heading">Frequently Asked Questions</h2>
       <details><summary>What file formats and coordinate systems are included in a license?</summary><p>Datasets are delivered as normalized CSV tables and GeoJSON spatial files in WGS84 (EPSG:4326), accompanied by a field dictionary, the source named on every record, and optional written summary reports matching the sample format.</p></details>
@@ -261,11 +264,15 @@
     </div>
   </main>
   <footer class="site-footer">
-    <div class="wrap">
-      <p class="disclaimer">The data is compiled from public records and is not a substitute for a site investigation.</p>
-      <p>Buried Risk Reports is a DBA of Red Pills of Freedom LLC (trade name registration pending).</p>
-      <p>Contact: <a href="mailto:dangerousmunitions@gmail.com">dangerousmunitions@gmail.com</a></p>
-      <p>Prepared by D.A. Williams (<a href="https://azbotsmith.com">azbotsmith.com</a>). Figures on this site are the counts in this compilation's data files as of 30 November 2026. This site is not an official government document.</p>
+    <div class="wrap footer-inner">
+      <div class="footer-col">
+        <p class="disclaimer">The data is compiled from public records and is not a substitute for a site investigation.</p>
+        <p>Prepared by D.A. Williams (<a href="https://azbotsmith.com">azbotsmith.com</a>). Figures on this site are the counts in this compilation's data files as of 30 November 2026. This site is not an official government document.</p>
+      </div>
+      <div class="footer-col">
+        <p>Buried Risk Reports is a DBA of Red Pills of Freedom LLC (trade name registration pending).</p>
+        <p>Contact: <a href="mailto:dangerousmunitions@gmail.com">dangerousmunitions@gmail.com</a></p>
+      </div>
     </div>
   </footer>
 </body>
